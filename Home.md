@@ -1,1 +1,1 @@
-Welcome to the MY xamitksx SPOJ wiki!
+Welcome to  MY SPOJ Solutions !
